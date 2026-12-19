@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Vegetable Crate Loss, Repair and Replacement Cost Model | Vegetablecrates</title>
+  <meta name="description" content="Model the true ownership cost of reusable vegetable crates: loss rate, damage, replacement timing and landed cost, to compare suppliers on cost per trip.">
+  <link rel="canonical" href="https://vegetablecrates.com/blog/vegetable-crate-loss-repair-replacement-cost-model.html">
+  <meta property="og:title" content="Vegetable Crate Loss, Repair and Replacement Cost Model">
+  <meta property="og:description" content="Model the true ownership cost of reusable vegetable crates: loss rate, damage, replacement timing and landed cost, to compare suppliers on cost per trip.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://vegetablecrates.com/blog/vegetable-crate-loss-repair-replacement-cost-model.html">
+  <meta property="og:image" content="https://brazenproducts.github.io/elipacko-assets/orange-box.jpg">
+  <meta property="og:image:width" content="900">
+  <meta property="og:image:height" content="600">
+  <meta property="og:site_name" content="Vegetablecrates">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vegetable Crate Loss, Repair and Replacement Cost Model">
+  <meta name="twitter:description" content="Model the true ownership cost of reusable vegetable crates: loss rate, damage, replacement timing and landed cost, to compare suppliers on cost per trip.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vegetable Crate Loss, Repair and Replacement Cost Model","description":"Model the true ownership cost of reusable vegetable crates: loss rate, damage, replacement timing and landed cost, to compare suppliers on cost per trip.","url":"https://vegetablecrates.com/blog/vegetable-crate-loss-repair-replacement-cost-model.html","datePublished":"2026-12-19","dateModified":"2026-12-19","publisher":{"@type":"Organization","name":"Elipacko USA","url":"https://elipacko.com"}}</script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:-apple-system,'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a1a1a;line-height:1.75}
+    header{border-bottom:1px solid #e5e5e5;padding:.9rem 1.5rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#fff;z-index:100}
+    .brand{font-size:.95rem;font-weight:800;color:#1a1a1a;letter-spacing:-.4px;text-decoration:none}
+    .brand em{color:#d97706;font-style:normal}
+    nav a{color:#555;font-size:.8rem;text-decoration:none;font-weight:500;margin-left:1.4rem}
+    nav a:hover{color:#d97706}
+    .wrap{max-width:740px;margin:0 auto;padding:2.5rem 1.5rem 5rem}
+    .post-cat{font-size:.72rem;color:#d97706;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin-bottom:.6rem}
+    h1{font-size:clamp(1.5rem,3.5vw,2.1rem);font-weight:800;line-height:1.18;margin-bottom:.9rem;color:#0a1628}
+    .byline{font-size:.78rem;color:#aaa;border-bottom:1px solid #eee;padding-bottom:1.1rem;margin-bottom:1.8rem}
+    h2{font-size:1.05rem;font-weight:700;color:#0a1628;margin:2.2rem 0 .6rem}
+    h3{font-size:.96rem;font-weight:700;color:#0a1628;margin:1.6rem 0 .4rem}
+    p{color:#3d3d3d;margin-bottom:1rem;font-size:.97rem}
+    ul,ol{color:#3d3d3d;font-size:.97rem;padding-left:1.5rem;margin-bottom:1rem}
+    li{margin-bottom:.45rem}
+    a{color:#d97706;font-weight:600;text-decoration:none}
+    a:hover{text-decoration:underline}
+    strong{color:#1a1a1a}
+    .cta{background:#fffbf0;border:1.5px solid #d97706;border-radius:8px;padding:1.4rem 1.6rem;margin:2.2rem 0}
+    .cta p{margin-bottom:.4rem;color:#78350f}
+    .cta a{color:#78350f;font-weight:700}
+    footer{border-top:1px solid #eee;padding:2rem 1.5rem;text-align:center;color:#bbb;font-size:.76rem;max-width:740px;margin:0 auto}
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" class="brand">Vegetablecrates <em>Guide</em></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/blog/index.html">Blog</a>
+    </nav>
+  </header>
+  <div class="wrap">
+    <p class="post-cat">Cost Analysis</p>
+    <h1>Vegetable Crate Loss, Repair and Replacement Cost Model</h1>
+    <p class="byline">Vegetablecrates Editorial &bull; December 2026</p>
+    <h2>Beyond Purchase Price: The Real Cost of a Crate Fleet</h2>
+<p>When growers, packers, and distributors evaluate reusable vegetable crates, the conversation tends to center on price per unit. A more useful view is total cost of ownership across the crate's working life. That view must include three items that rarely appear on a quote: repair, loss, and replacement. Together they often decide whether a reuse program beats disposable packaging or merely matches it.</p>
+<p>This cost analysis shows how to model those factors so you can budget accurately and compare suppliers on a like-for-like basis.</p>
+<h2>The Basic Ownership Equation</h2>
+<p>Annual cost per crate in service can be expressed simply:</p>
+<ul>
+<li>Purchase cost spread over expected service life.</li>
+<li>Plus annual cleaning and handling cost.</li>
+<li>Plus annual repair cost.</li>
+<li>Plus the cost of crates lost or unrecovered.</li>
+<li>Minus any scrap or recycling value at retirement.</li>
+</ul>
+<p>Divide the total by the number of trips per year to reach cost per trip, the figure that should be compared against disposable alternatives.</p>
+<h2>Modeling Loss Rate</h2>
+<p>Loss is the silent budget killer in open-loop and semi-open-loop systems. Crates leave your control, travel to customers, and sometimes never return. Loss rates vary widely by program design. A tightly managed closed loop with a small number of known customers sees far lower loss than a broad distribution network with many receiving points.</p>
+<p>As an illustrative example, if a crate costs a fixed amount and a program loses 5 percent of the fleet per cycle year, the effective replacement burden is a meaningful share of the capital base annually. Even small changes in loss rate move cost per trip noticeably. Use your own tracking data rather than assumptions, and revisit it quarterly.</p>
+<h2>Ways to Reduce Loss</h2>
+<ul>
+<li>Brand crates clearly with ownership marks and contact information.</li>
+<li>Use a deposit or return-credit arrangement with customers.</li>
+<li>Count crates out and in at every handoff.</li>
+<li>Assign unique IDs or barcodes in higher-value fleets.</li>
+<li>Reduce return-leg friction with collapsible or nestable formats.</li>
+</ul>
+<h2>Modeling Repair and Damage</h2>
+<p>PP crates are durable, yet they are not indestructible. Forklift contact, overloading, dropping, and sun exposure all shorten life. Repair for plastic crates is limited, so most damage results in retirement rather than repair. Model a damage rate per cycle and treat a damaged crate as a partial replacement. Specification matters here: wall thickness, rib design, and resin quality directly influence how many trips a crate survives. A cheaper crate that fails at half the trips is a more expensive crate per trip.</p>
+<h2>Modeling Replacement Timing</h2>
+<p>Even well-managed fleets age. UV exposure, repeated washing, and stacking stress gradually reduce performance. Plan a rolling replacement schedule rather than replacing the entire fleet at once. A common approach is to retire a small percentage each year and fund it from operating budget, which smooths capital spending and maintains consistent fleet quality.</p>
+<h2>Worked Illustration</h2>
+<p>Consider two crates quoted for a vegetable distribution lane. Crate A is priced lower and survives fewer trips under real handling. Crate B costs more up front but has thicker walls and a better rib structure. When each price is divided by realistic service trips and combined with loss and cleaning costs, Crate B frequently produces the lower cost per trip. The exact numbers depend on your lane, but the method is the same: let trip life, not sticker price, drive the decision.</p>
+<h2>Landed Cost Belongs in the Model</h2>
+<p>For imported crates, purchase cost should be a landed figure including freight, duty, and delivery. Elipacko is a US-available direct manufacturer producing in Thailand and Vietnam, where PP packaging currently faces 0% antidumping duty, and it offers custom sizes and FDA-compliant resin. US manufacturing is in development. Comparing landed costs across suppliers prevents false savings from low ex-works prices that grow once freight and duty are added.</p>
+<h2>Building Your Own Model</h2>
+<p>A spreadsheet with six inputs is enough: landed unit cost, trips per year, expected service life, annual loss rate, annual damage rate, and cleaning cost per trip. Run three scenarios, conservative, expected, and optimistic, and review how sensitive the result is to loss rate in particular. Sensitivity analysis reveals where operational effort pays off most.</p>
+<h2>Next Steps</h2>
+<p>Gather real data from a pilot lane, then scale with confidence. For crate formats and custom sizing, review <a href="https://elipacko.com/agriculture-packaging/">vegetable crates and produce packaging from Elipacko</a>, and consider lightweight <a href="https://elipacko.com/pp-corrugated-boxes/">PP corrugated vegetable boxes</a> where collapsible storage and low return-freight cost are priorities. A clear ownership model turns reusable packaging from a leap of faith into a measurable, defensible investment.</p>
+
+  </div>
+  <footer>
+    <p>&copy; 2026 Vegetablecrates — Industry guides and packaging information</p>
+  </footer>
+</body>
+</html>
